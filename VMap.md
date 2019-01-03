@@ -3,7 +3,7 @@ VMap contains the following components as outlined in this [diagram](https://www
 
 ## Components
 
-## VMap
+### VMap
 Handles which layers are currently shown on the map as well as the logic for adding layers and controls to the map. Only one set of layers, indicated by `currentLayerSetId`, can be shown at a time.
 
 `layers-control.js` contains JS defining the map controls. 
