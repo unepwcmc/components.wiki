@@ -30,10 +30,14 @@ The `Dataset` can be selected or deselected and will request that layers are hid
 
 The events are used via an eventHub to communicate between `VMap` and `Dataset`. In theory, `VMap` knows only about layers and the `Dataset` contains the information defining theses layers. The events used are:
 
-`map-set-current`: `Dataset` requests a set of layers to have visibility set to visible.
-`map-hide-layers`: `Dataset` requests a set of layers to have visibility set to none.
+`map-set-current`: `Dataset` requests a set of layers to have visibility set to visible
+
+`map-hide-layers`: `Dataset` requests a set of layers to have visibility set to none
+
 `map-create-layer`: adds a layer to the map
+
 `map-reload-layers`: marks all layers to be re-created when before showing and re-creates all currently selected layers to the map
+
 `deselect-${datasetId}`: deselects the given dataset
 
 ## Layer lifecycle
