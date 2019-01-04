@@ -1,9 +1,9 @@
-#VNav
+# VNav
 
-##Outline
+## Outline
 VNav is a simple nav that can be both a burger nav and nav bar. It also allows for dropdown nav items. A nav item will be a dropdown item if the page has children. Pages with children currently do not act as links.
 
-##Props
+## Props
 
 ```
 TYPES
