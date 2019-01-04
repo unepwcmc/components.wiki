@@ -28,7 +28,7 @@ selected: Option | null
 ```
 
 ## 2-way binding
-When an option is selected an event `update:selected-option` us emitted with the selection(s) as the event payload.
+When an option is selected an event `update:selected-option` is emitted with the selection(s) as the event payload.
 
 ## Using with a form
 In order to link with a form there is a hidden input with id = `${this.config.id}-hidden`. Make sure to check what you are using for v-model. This is currently `selectedInternal.name` which will only work for a single select. 
