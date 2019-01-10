@@ -15,8 +15,8 @@ Option: {id: Number|String, name: String}
 
 // used to configure the select element
 config = {
-  id: Number|String
-  label: String
+  id?: Number|String //required if label is given
+  label?: String
   isMultiple: Boolean
 }
 
